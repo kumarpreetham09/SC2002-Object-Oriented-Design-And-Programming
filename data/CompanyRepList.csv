@@ -1,0 +1,6 @@
+CompanyRepID,Name,CompanyName,Department,Position,Email,Status,Password
+CR001,Michael Lim,Shopee,Product,Internship Program Manager,michael.lim@shopee.com,APPROVED,password
+CR002,Emily Wong,DBS Bank,Digital Banking,Senior Recruiter,emily.wong@dbs.com,APPROVED,password
+CR003,Sarah Chen,Microsoft,Cloud Services,Talent Acquisition Lead,sarah.chen@microsoft.com,APPROVED,password
+CR004,David Tan,Grab,Technology,Engineering Manager,david.tan@grab.com,APPROVED,password
+CR005,John Lee,Google,Engineering,HR Manager,john.lee@google.com,APPROVED,password
